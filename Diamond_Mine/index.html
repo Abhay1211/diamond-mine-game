@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diamond Mine Game</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💎 Diamond Mine</h1>
+
+    <div class="info">
+      <p>Diamonds: <span id="diamondCount">0</span></p>
+    </div>
+
+    <div class="difficulty-box">
+      <label>Select Difficulty</label>
+
+      <select id="difficulty">
+        <option value="3">Easy (3 Bombs)</option>
+        <option value="5" selected>Medium (5 Bombs)</option>
+        <option value="8">Hard (8 Bombs)</option>
+        <option value="12">Extreme (12 Bombs)</option>
+      </select>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <button id="restartBtn">Restart Game</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
